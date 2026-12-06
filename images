@@ -140,7 +140,7 @@
         </div>
 
         <div class="photo-card">
-            <img src="images/4.jpg" alt="Trust Activity">
+            <img src="2.jpg" alt="Trust Activity 1">
             <h3>Our Work</h3>
             <p>Creating equal opportunities.</p>
         </div>
@@ -148,20 +148,21 @@
     </div>
 
 </section>
+<div class="gallery">
 
-    <div class="gallery">
+    <img src="2.jpg" alt="Trust Activity 1">
 
-        <img src="images/2.jpg" alt="Trust Activity 1">
+    <img src="3.jpg" alt="Trust Activity 2">
 
-        <img src="images/3.jpg" alt="Trust Activity 2">
+    <img src="4.jpg" alt="Trust Activity 3">
 
-        <img src="images/4.jpg" alt="Trust Activity 3">
+    <img src="5.jpg" alt="Trust Activity 4">
 
-        <img src="images/5.jpg" alt="Trust Activity 4">
+    <img src="6.jpg" alt="Trust Activity 5">
 
-        <img src="images/6.jpg" alt="Trust Activity 5">
+    <img src="7.jpg" alt="Trust Activity 6">
 
-        <img src="images/7.jpg" alt="Trust Activity 6">
+</div>
 
     </div>
 
