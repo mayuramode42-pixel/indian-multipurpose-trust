@@ -215,3 +215,9 @@ header p {
     max-width: 900px;
     margin: 15px auto;
 }
+.home-logo {
+    width: 180px;
+    height: auto;
+    display: block;
+    margin: 0 auto 25px;
+}
