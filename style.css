@@ -221,3 +221,18 @@ header p {
     display: block;
     margin: 0 auto 25px;
 }
+.donate-btn {
+    display: inline-block;
+    background-color: #e67e22;
+    color: white;
+    padding: 14px 30px;
+    text-decoration: none;
+    border-radius: 30px;
+    margin: 15px;
+    font-weight: bold;
+}
+
+.donate-btn:hover {
+    background-color: darkgreen;
+    color: white;
+}
