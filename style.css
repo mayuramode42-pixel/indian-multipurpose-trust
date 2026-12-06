@@ -196,4 +196,22 @@ header p {
         grid-template-columns: 1fr;
     }
 
+#about {
+    background-color: #f0f7ff;
+    padding: 50px 30px;
+    text-align: center;
+}
+
+#about h2 {
+    color: darkblue;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+#about p {
+    color: #333;
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 900px;
+    margin: 15px auto;
 }
